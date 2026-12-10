@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --ivory: #F8F3E9;
+  --beige: #EAE0D2;
+  --burgundy: #641F25;
+  --burgundy-deep: #4C151A;
+  --sage: #A7B29A;
+  --charcoal: #393632;
+  --charcoal-soft: #635D56;
+  --rose: #D9B9B4;
+  --paper: #FCF9F4;
+}
+
+@theme inline {
+  --color-ivory: var(--ivory);
+  --color-beige: var(--beige);
+  --color-burgundy: var(--burgundy);
+  --color-burgundy-deep: var(--burgundy-deep);
+  --color-sage: var(--sage);
+  --color-charcoal: var(--charcoal);
+  --color-charcoal-soft: var(--charcoal-soft);
+  --color-rose: var(--rose);
+  --color-paper: var(--paper);
+
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--ivory);
+  color: var(--charcoal);
+}
+
+body {
+  background-color: var(--ivory);
+  color: var(--charcoal);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: #D9B9B4;
+  color: #393632;
+}
+
+/* Subtle linen grain & delicate crochet dot motif */
+.bg-crochet-weave {
+  background-image: radial-gradient(rgba(100, 31, 37, 0.055) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Custom calm scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F3E9;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9B9B4;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #641F25;
+}
